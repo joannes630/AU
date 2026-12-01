@@ -138,8 +138,8 @@
 | Monday               - |  Tuesday              - | Wednesday            - | Thursday             - | Friday               - | Saturday             - | Sunday               - |
 |------------------------|-------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
 |                        | 1                       |                      2 | 3                      |                      4 |                      5 |                      6 |
-|                        | Give HW 5               |                        | NoSQL and MongoDb      |                        |                        |                        |
-|                        | SQL Injection Attacks   |                        |                        |                        |                        |                        |
+|                        | SQL Injection Attacks   |                        | NoSQL and MongoDb      |                        |                        |                        |
+|                        |                         |                        | Give HW 5              |                        |                        |                        |
 |                        |                         |                        |                        |                        |                        |                        |
 |                        |                         |                        |                        |                        |                        |                        |
 |                        |                         |                        |                        |                        |                        |                        |
