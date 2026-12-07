@@ -146,3 +146,19 @@ var student = school.Student.findOne({ _id: 1004 });
 var gpa = calculateGPA(student);
 print(gpa.toFixed(2));
 
+
+// To print the grades for all courses of one student
+const student = db.Student.findOne(
+  { StudentName: "Emily Garcia" },
+  { _id: 0, "Enrollments.Course.CourseName": 1, "Enrollments.Grade": 1 }
+)
+
+if (student) {
+  print(
+    (student.Enrollments ?? [])
+      .map(({ Course, Grade }) => `${Course.CourseName} - ${Grade}`)
+      .join("\n")
+  )
+} else {
+  print("Student not found.")
+}
