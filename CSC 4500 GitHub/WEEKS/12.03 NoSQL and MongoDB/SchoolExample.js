@@ -129,24 +129,29 @@ db.Student.find({ _id: 1002 });
 
 db.Student.find({StudentName: "Daniel Lee"});
 
-db.Student.find({StudentName: "Daniel Lee"},
-    {_id: 0, Address: 1, PhoneNumbers: 1}
-);
+
 
 db.Student.find(
     { "Majors.MajorName": "Computer Science" }
 );
 
+// 1. 
+db.Student.find({StudentName: "Daniel Lee"},
+    {_id: 0, Address: 1, PhoneNumbers: 1}
+);
+
+// 2.
 db.Student.find(
     { "Majors.MajorName": "Computer Science" },
     { _id: 0, StudentName: 1 }
 );
 
+// 3. 
 var student = school.Student.findOne({ _id: 1004 });
 var gpa = calculateGPA(student);
 print(gpa.toFixed(2));
 
-
+// 4.
 // To print the grades for all courses of one student
 const student = db.Student.findOne(
   { StudentName: "Emily Garcia" },
